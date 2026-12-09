@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ecfdf5;
+  color: #1e293b;
+}
+
+.cabecalho {
+  background-color: #059669;
+  padding: 24px;
+  border-bottom: 4px solid #065f46;
+  letter-spacing: 0.5px;
+}
+
+.menu-lateral {
+  background-color: #d1fae5;
+  padding: 24px 20px;
+  border-right: 2px solid #a7f3d0;
+}
+
+.menu-lateral li {
+  margin-bottom: 18px;
+}
+
+.menu-lateral a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.menu-lateral a:hover {
+  background-color: #a7f3d0;
+  color: #065f46;
+}
+
+.conteudo {
+  padding: 32px;
+  background-color: #f8fafc;
+}
+
+.cartao-indicador {
+  border: 2px solid #a7f3d0;
+  border-radius: 14px;
+  padding: 24px;
+  margin: 10px 0;
+}
+
+.botao {
+  background-color: #059669;
+  border: 2px solid #047857;
+  border-radius: 10px;
+  padding: 12px 22px;
+  font-weight: 600;
+}
+
+.botao:hover {
+  background-color: #047857;
+}
+
+.formulario-login {
+  border: 2px solid #a7f3d0;
+  border-radius: 16px;
+  padding: 36px;
+}
+
+.campo-texto input {
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.tabela-viagens {
+  border: 1px solid #a7f3d0;
+  border-radius: 10px;
+  overflow: hidden;
+}

@@ -1,0 +1,77 @@
+.pagina-viagens {
+    padding: 24px;
+}
+
+.cabecalho-viagens {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 16px;
+}
+
+.cabecalho-viagens h1 {
+    font-size: 28px;
+    color: #059669;
+}
+
+.tabela-viagens {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabela-viagens th,
+.tabela-viagens td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.tabela-viagens th {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.tabela-viagens tbody tr {
+    cursor: pointer;
+}
+
+.tabela-viagens tbody tr:hover {
+    background-color: #ecfdf5;
+}
+
+.botao-acao {
+    padding: 7px 12px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 4px;
+    background-color: #198754;
+    color: white;
+    cursor: pointer;
+}
+
+.botao-detalhes {
+    background-color: #0284c7;
+}
+
+.botao-detalhes:hover {
+    background-color: #0369a1;
+}
+
+.botao-excluir {
+    background-color: #dc3545;
+}
+
+@media (max-width: 600px) {
+    .cabecalho-viagens {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .tabela-viagens th,
+    .tabela-viagens td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
